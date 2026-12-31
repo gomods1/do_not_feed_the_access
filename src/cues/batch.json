@@ -1,0 +1,152 @@
+{
+  "out_dir": ".",
+  "sounds": [
+    {
+      "out": "relay.wav",
+      "sr": 48000,
+      "duration": 0.183,
+      "normalize": -1.6,
+      "layers": [
+        {
+          "type": "sfx",
+          "kind": "solenoid",
+          "params": {
+            "size": 0.24,
+            "metal": 0.23,
+            "thump": 0.24,
+            "bounce": 0.32,
+            "seed": 64
+          },
+          "gain": 0.48
+        },
+        {
+          "type": "drum",
+          "kind": "woodblock",
+          "params": {
+            "tune": 1070
+          },
+          "gain": 0.82
+        },
+        {
+          "type": "drum",
+          "kind": "woodblock",
+          "params": {
+            "tune": 1070
+          },
+          "at": 0.074,
+          "gain": 0.52
+        }
+      ],
+      "fx": [
+        {
+          "type": "lowpass",
+          "cutoff": 3400,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "out": "paper.wav",
+      "sr": 48000,
+      "duration": 0.215,
+      "normalize": -1.6,
+      "layers": [
+        {
+          "type": "sfx",
+          "kind": "paper",
+          "params": {
+            "action": "turn",
+            "dur": 0.17,
+            "seed": 9
+          },
+          "gain": 0.85
+        },
+        {
+          "type": "sfx",
+          "kind": "click",
+          "params": {
+            "tone": 1750
+          },
+          "gain": 0.48
+        },
+        {
+          "type": "drum",
+          "kind": "clave",
+          "params": {
+            "tune": 1910
+          },
+          "at": 0.115,
+          "gain": 0.45
+        }
+      ],
+      "fx": [
+        {
+          "type": "lowpass",
+          "cutoff": 3000,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "out": "pulse.wav",
+      "sr": 48000,
+      "duration": 0.325,
+      "normalize": -1.6,
+      "layers": [
+        {
+          "type": "sfx",
+          "kind": "heartbeat",
+          "params": {
+            "rate": 1.55,
+            "dur": 0.32
+          },
+          "gain": 0.28
+        },
+        {
+          "type": "drum",
+          "kind": "log_drum",
+          "params": {
+            "tune": 515,
+            "decay": 0.087
+          },
+          "gain": 0.9
+        },
+        {
+          "type": "drum",
+          "kind": "log_drum",
+          "params": {
+            "tune": 515,
+            "decay": 0.087
+          },
+          "at": 0.154,
+          "gain": 0.64
+        },
+        {
+          "type": "drum",
+          "kind": "woodblock",
+          "gain": 0.25,
+          "at": 0.005,
+          "params": {
+            "tune": 1550
+          }
+        },
+        {
+          "type": "drum",
+          "kind": "woodblock",
+          "gain": 0.2,
+          "at": 0.159,
+          "params": {
+            "tune": 1550
+          }
+        }
+      ],
+      "fx": [
+        {
+          "type": "lowpass",
+          "cutoff": 2100,
+          "order": 2
+        }
+      ]
+    }
+  ]
+}

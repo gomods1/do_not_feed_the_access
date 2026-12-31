@@ -1,0 +1,77 @@
+door|Front door|Puerta de entrada|Входная дверь|大门|Wohnungstür|현관문
+knock|Someone is knocking|Llaman a la puerta|В дверь стучат|有人敲门|Es klopft an der Tür|누군가 문을 두드립니다
+doorNotes|{0} notes|{0} notas|Записок {0}|{0} 张便条|{0} Zettel|쪽지 {0}장
+roomActivity|Apartment activity|Actividad en el apartamento|События в квартире|公寓动态|Geschehen in der Wohnung|아파트에서 일어나는 일
+sleeping|Sleeping|Durmiendo|Сон|正在睡觉|Schlaf|자는 중
+dozing|Your eyes are closing|Se te cierran los ojos|Глаза закрываются|眼睛快闭上了|Dir fallen die Augen zu|눈이 감깁니다
+ad.dozing|The room blurs. Black bands close in from above and below.|La habitación se desenfoca. Dos franjas negras se juntan desde arriba y abajo.|Комната расплывается. Сверху и снизу сходятся чёрные полосы.|房间变得模糊。上下两条黑带向中间合拢。|Das Zimmer verschwimmt. Schwarze Balken schieben sich von oben und unten zusammen.|방이 흐릿해집니다. 위아래에서 검은 띠가 가운데로 모입니다.
+knockout|You fell asleep from exhaustion|Te has quedado dormido por agotamiento|Вы заснули от изнеможения|你因精疲力竭睡着了|Du bist vor Erschöpfung eingeschlafen|지쳐서 잠들었습니다
+need.zero|Health has reached zero|La salud ha llegado a cero|Здоровье упало до нуля|健康已降至零|Gesundheit auf null gesunken|건강이 0이 되었습니다
+working|At work|Trabajando|На работе|正在工作|Bei der Arbeit|근무 중
+shopping|Out shopping|Haciendo la compra|В магазине|正在购物|Beim Einkaufen|장보는 중
+ad.sleeping|Three Zs on black.|Tres zetas sobre fondo negro.|Три буквы Z на чёрном фоне.|黑色背景上有三个字母 Z。|Drei Z auf schwarzem Grund.|검은 바탕에 알파벳 Z 세 개가 보입니다.
+ad.working|A shovel scatters dirt.|Una pala lanza tierra.|Лопата разбрасывает землю.|一把铲子扬起泥土。|Eine Schaufel wirft Erde hoch.|삽이 흙을 퍼서 뿌립니다.
+ad.shopping|A white shopping cart.|Un carrito blanco.|Белая тележка для покупок.|一辆白色购物车。|Ein weißer Einkaufswagen.|흰색 쇼핑 카트입니다.
+ad.knockout|A spiral with little stars.|Una espiral con estrellitas.|Спираль со звёздочками.|带小星星的螺旋图案。|Eine Spirale mit kleinen Sternen.|작은 별들이 있는 나선입니다.
+mysteryMarks|{0} question marks|{0} interrogantes|Вопросительных знаков {0}|{0} 个问号|{0} Fragezeichen|물음표 {0}개
+ad.mystery.Embudo|A funnel under a jagged speech bubble.|Un embudo bajo un bocadillo en picos.|Воронка под речевым пузырём с острыми краями.|锯齿状对话气泡下有个漏斗。|Ein Trichter unter einer gezackten Sprechblase.|뾰족한 말풍선 아래 깔때기가 있습니다.
+ad.mystery.Percha|A coat hanger.|Una percha.|Вешалка для одежды.|一个衣架。|Ein Kleiderbügel.|옷걸이입니다.
+ad.mystery.Vaca|A cow’s head.|La cabeza de una vaca.|Голова коровы.|一个牛头。|Ein Kuhkopf.|소 머리입니다.
+ad.healthFade|The screen turns red.|La pantalla se tiñe de rojo.|Экран краснеет.|屏幕变红。|Der Bildschirm färbt sich rot.|화면이 붉게 물듭니다.
+ad.room|Cracks run down the grey wall. A coffee maker sits on a mauve fridge to the left. The door doubles as a noticeboard for jobs. A narrow metal bed stands on the right.|Unas grietas recorren la pared gris. A la izquierda, una cafetera sobre una nevera malva. La puerta sirve de tablón de ofertas de trabajo. A la derecha hay una cama estrecha de barras metálicas.|По серой стене тянутся трещины. Слева на сиреневом холодильнике стоит кофеварка. На двери висят объявления о работе. Справа узкая металлическая кровать.|灰墙上布满裂缝。左侧淡紫色冰箱上放着咖啡机。门上贴着招聘启事。右侧是一张狭窄的金属床。|Risse ziehen sich über die graue Wand. Links steht eine Kaffeemaschine auf einem lilafarbenen Kühlschrank. An der Tür hängen Stellenanzeigen. Rechts steht ein schmales Metallbett.|회색 벽에 금이 가 있습니다. 왼쪽 연보라색 냉장고 위에 커피 메이커가 있습니다. 문에는 구인 광고가 붙어 있습니다. 오른쪽에는 좁은 철제 침대가 있습니다.
+helpRoom|From Home, Tab goes to the kitchen, then job notices and any items on the shelves. Enter opens a job offer to read the requirements. Check the door for visitors or messages. Escape returns to the desk.|Desde Inicio, Tabulador pasa a la cocina, luego a las ofertas de trabajo y por último a los objetos de las estanterías, si los hay. Intro abre una oferta para leer los requisitos. En la puerta puedes atender visitas y leer notas. Escape vuelve al escritorio.|После Home нажимайте Tab, чтобы перейти на кухню, затем к вакансиям и, если на полках есть предметы, к ним. Enter открывает объявление с требованиями. У двери можно встретить посетителей или прочитать записки. Escape возвращает к рабочему столу.|按 Home 后用 Tab 依次转到厨房、招聘启事和架子上的物品（如有）。按回车键打开招聘启事，查看要求。到门口接待访客或查看便条。按 Escape 返回桌面。|Nach Pos1 bringt dich Tab zur Küche, dann zu den Stellenangeboten und gegebenenfalls zu den Gegenständen im Regal. Eingabe öffnet ein Angebot mit den Anforderungen. An der Tür findest du Besuch oder Nachrichten. Mit Escape geht es zum Schreibtisch zurück.|Home을 누른 뒤 Tab으로 주방, 구인 광고, 선반에 물건이 있으면 그 물건 순으로 이동합니다. Enter로 구인 광고를 열어 지원 조건을 확인하세요. 문에서 방문객이나 쪽지를 확인하세요. Escape로 책상 쪽으로 돌아갑니다.
+bed|Bed|Cama|Кровать|床|Bett|침대
+kitchen|Kitchen|Cocina|Кухня|厨房|Küche|주방
+fridge|Fridge|Nevera|Холодильник|冰箱|Kühlschrank|냉장고
+market|Supermarket|Supermercado|Супермаркет|超市|Supermarkt|슈퍼마켓
+fast|Order takeaway|Comida a domicilio|Заказать еду|点外卖|Essen bestellen|배달 음식 주문
+jobs|Job notices|Ofertas de trabajo|Вакансии|招聘启事|Stellenangebote|구인 광고
+jobLater|Currently unavailable|Ahora no está disponible|Сейчас недоступно|暂不可用|Derzeit nicht verfügbar|현재 이용 불가
+pay|{0} hours, {1} dollars|{0} horas, {1} dólares|Часов {0}, оплата в долларах {1}|{0} 小时，{1} 美元|{0} Stunden, {1} Dollar|{0}시간, {1}달러
+helpBed|Left and Right change the number of hours. Move down to Sleep and press Enter to start.|Izquierda y derecha cambian las horas. Baja hasta Dormir y pulsa Intro para empezar.|Стрелки влево и вправо меняют длительность сна. Перейдите вниз к пункту «Спать» и нажмите Enter.|按左右方向键调整小时数。向下移到睡觉并按回车键开始。|Mit Pfeil links und rechts änderst du die Stundenzahl. Gehe nach unten zu Schlafen und drücke Eingabe.|왼쪽과 오른쪽 화살표로 수면 시간을 바꿉니다. 아래로 이동해 자기에서 Enter를 누르세요.
+hours|{0} hours|{0} horas|Часов {0}|{0} 小时|{0} Stunden|{0}시간
+sleep|Sleep|Dormir|Спать|睡觉|Schlafen|자기
+fired|Dismissed|Despedido|Вас уволили|已被解雇|Entlassen|해고됨
+takeJob|Take the job|Aceptar el trabajo|Взяться за работу|接受工作|Stelle annehmen|일자리 수락
+workResult|Job result|Resultado del trabajo|Итог работы|工作结果|Arbeitsergebnis|근무 결과
+helpFridge|Control Up gives the food details. Enter consumes one serving.|Control arriba lee los detalles del alimento. Intro consume una ración.|Control и стрелка вверх читают сведения о еде. Enter расходует одну порцию.|按 Control 加上方向键听取食物详情。按回车键吃一份。|Strg und Pfeil auf liest Einzelheiten zur Nahrung vor. Eingabe verbraucht eine Portion.|Control과 위쪽 화살표로 음식 정보를 듣습니다. Enter로 한 개를 먹습니다.
+food.coffee|Coffee|Café|Кофе|咖啡|Kaffee|커피
+food.chinese|Chinese food|Comida china|Китайская еда|中餐|Chinesisches Essen|중국 음식
+food.pizza|Pizza|Pizza|Пицца|披萨|Pizza|피자
+food.hotdog|Hot dog|Perrito caliente|Хот-дог|热狗|Hotdog|핫도그
+food.fruit|Fruit|Fruta|Фрукты|水果|Obst|과일
+food.chicken|Chicken|Pollo|Курица|鸡肉|Hähnchen|닭고기
+food.yogurt|Yoghurt|Yogur|Йогурт|酸奶|Joghurt|요구르트
+food.addHealth|Health {0}|Salud {0}|Здоровье {0}|健康 {0}|Gesundheit {0}|건강 {0}
+food.reduceHunger|Food {0}|Comida {0}|Сытость {0}|饱腹度 {0}|Sättigung {0}|포만감 {0}
+food.modifySleep|Rest {0}|Descanso {0}|Отдых {0}|休息 {0}|Erholung {0}|휴식 {0}
+stock|{0}, {1} left|{0}, quedan {1}|{0}, осталось {1}|{0}，剩余 {1} 份|{0}, noch {1} übrig|{0}, {1}개 남음
+selectedFood|{0}, quantity {1}, {2} each|{0}, cantidad {1}, {2} por unidad|{0}, количество {1}, цена за штуку {2}|{0}，数量 {1}，单价 {2}|{0}, Menge {1}, je {2}|{0}, 수량 {1}, 개당 {2}
+foodSubtotal|{0}, quantity {1}, subtotal {2} dollars|{0}, cantidad {1}, subtotal {2} dólares|{0}, количество {1}, сумма в долларах {2}|{0}，数量 {1}，小计 {2} 美元|{0}, Menge {1}, Zwischensumme {2} Dollar|{0}, 수량 {1}, 소계 {2}달러
+shelfPrice|Listed price per serving, {0}|Precio de lista por unidad, {0}|Цена за порцию по списку, {0}|每份标价，{0}|Angegebener Preis pro Portion, {0}|한 개당 표시 가격, {0}
+emptyOrder|Add an item first|Añade algún producto|Сначала добавьте товар|请先添加商品|Füge zuerst einen Artikel hinzu|먼저 상품을 추가하세요
+overBudget|Not enough money. Balance {0} dollars|Fondos insuficientes. Saldo de {0} dólares|Недостаточно денег. Остаток в долларах {0}|余额不足。现有 {0} 美元|Nicht genug Geld. Guthaben {0} Dollar|돈이 부족합니다. 잔액 {0}달러
+helpOrder|Left removes and Right adds. Two-for-one offers change in pairs. Subtotals include discounts. Control Up reads details. Press Enter on the total to buy.|Izquierda quita y derecha añade. Las ofertas dos por uno van por pares. El subtotal incluye el descuento. Control arriba lee los detalles. Pulsa Intro en el total para comprar.|Стрелка влево убирает товар, вправо добавляет. По акции «два по цене одного» количество меняется парами. В сумме учтены скидки. Control и стрелка вверх читают подробности. Для покупки нажмите Enter на итоговой сумме.|按左方向键减少数量，按右方向键增加数量。买一送一的商品每次增减两份。小计已算入折扣。按 Control 加上方向键听取详情。在总计上按回车键购买。|Pfeil links entfernt, Pfeil rechts fügt hinzu. Bei zwei zum Preis von einem ändert sich die Menge paarweise. Rabatte sind in der Zwischensumme enthalten. Strg und Pfeil auf liest Details. Drücke zum Kaufen beim Gesamtbetrag die Eingabetaste.|왼쪽 화살표로 빼고 오른쪽 화살표로 더합니다. 한 개를 사면 하나를 더 주는 상품은 두 개씩 바뀝니다. 소계에는 할인이 반영됩니다. Control과 위쪽 화살표로 세부 정보를 듣습니다. 총액에서 Enter로 구매합니다.
+trip|Round trip, {0} minutes|Ida y vuelta, {0} minutos|На дорогу туда и обратно уйдёт минут {0}|往返需要 {0} 分钟|Hin- und Rückweg, {0} Minuten|왕복 {0}분
+deliveryTime|Delivery in one hour|Entrega en una hora|Доставка через час|一小时后送达|Lieferung in einer Stunde|한 시간 후 배달
+ad.market|A shopping list on squared paper hangs on the fridge. A diagram at the bottom shows a return trip to the market.|Una lista de la compra en papel cuadriculado cuelga de la nevera. Al pie, un esquema muestra la ida y vuelta al mercado.|На холодильнике висит список покупок на бумаге в клетку. Внизу нарисован путь до магазина и обратно.|冰箱上挂着一张方格纸购物清单。下方的示意图标着去超市的往返路程。|Am Kühlschrank hängt ein Einkaufszettel auf kariertem Papier. Unten zeigt eine Skizze den Weg zum Supermarkt und zurück.|냉장고에 모눈종이로 된 장보기 목록이 걸려 있습니다. 아래 그림에는 슈퍼마켓까지 오가는 길이 표시되어 있습니다.
+ad.fast|A yellow FoodEx flyer shows a pizza, a hot dog and two takeaway cartons. A little scooter marks the order button.|Un folleto amarillo de FoodEx muestra una pizza, un perrito y dos cajas de comida para llevar. Una moto pequeña señala el botón de pedido.|На жёлтой листовке FoodEx изображены пицца, хот-дог и две коробки с едой. У кнопки заказа маленький мотороллер.|黄色的 FoodEx 传单上画着披萨、热狗和两个外卖纸盒。下单按钮旁有辆小摩托车。|Auf einem gelben FoodEx-Flyer sind eine Pizza, ein Hotdog und zwei Essenskartons abgebildet. Ein kleiner Motorroller markiert den Bestellknopf.|노란 FoodEx 전단에 피자, 핫도그, 포장 상자 두 개가 그려져 있습니다. 작은 스쿠터가 주문 버튼을 표시합니다.
+ad.fridge|The fridge door swings out towards the bed. Its deep grey racks face two white shelves.|La puerta de la nevera se abre hacia la cama. Sus compartimentos grises y hondos quedan frente a dos baldas blancas.|Дверца холодильника открывается в сторону кровати. Напротив глубоких серых отделений видны две белые полки.|冰箱门向床边打开。门上的深灰色置物格正对着两层白色搁板。|Die Kühlschranktür schwingt zum Bett hin auf. Gegenüber den tiefen grauen Türfächern liegen zwei weiße Ablagen.|냉장고 문이 침대 쪽으로 열립니다. 문 안쪽의 깊은 회색 수납칸이 흰 선반 두 개와 마주 봅니다.
+ad.bed|A tiny red bed hangs over the corner of the sleep panel. White arrows flank the number of hours.|Una cama roja en miniatura asoma por la esquina del panel de sueño. Dos flechas blancas flanquean el número de horas.|В углу панели сна нарисована крошечная красная кровать. По обе стороны от числа часов белые стрелки.|睡眠面板一角有张红色小床。小时数两侧各有一个白色箭头。|Über der Ecke des Schlaffensters schwebt ein winziges rotes Bett. Weiße Pfeile stehen zu beiden Seiten der Stundenzahl.|수면 창 모서리에 작은 빨간 침대가 걸쳐 있습니다. 시간 숫자 양옆에는 흰 화살표가 있습니다.
+order|Place order, total {0}|Hacer pedido, total {0}|Оформить заказ, итого {0}|下单，合计 {0}|Bestellen, insgesamt {0}|주문하기, 총액 {0}
+ad.doorNumber|A gold 16 on the open door.|En la puerta abierta se ve un 16 dorado.|На открытой двери золотой номер 16.|敞开的门上有金色的数字 16。|An der offenen Tür steht eine goldene 16.|열린 문에 금색 숫자 16이 보입니다.
+oneDoorNote|One note|Una nota|Одна записка|一张便条|Ein Zettel|쪽지 한 장
+noteArrived|There is a new note at the door. F2 to find it.|Hay una nota nueva en la puerta. F2 para localizarla.|У двери новая записка. Нажмите F2, чтобы найти её.|门口有新便条。按 F2 定位。|An der Tür hängt ein neuer Zettel. Mit F2 findest du ihn.|문에 새 쪽지가 있습니다. F2로 찾으세요.
+knockAndNote|A knock and a note at the door. F2 to find the door.|Llaman y hay una nota. F2 para localizar la puerta.|В дверь стучат, там есть записка. Нажмите F2, чтобы найти дверь.|有人敲门，门口有便条。按 F2 找到门。|Es klopft und an der Tür hängt ein Zettel. Mit F2 findest du die Tür.|문을 두드리는 소리가 나고 쪽지가 있습니다. F2로 문을 찾으세요.
+oneHour|1 hour|1 hora|1 час|1 小时|1 Stunde|1시간
+allHours|All day|Todo el día|Круглосуточно|全天|Ganztägig|하루 종일
+shiftTime|From {0} to {1}|De {0} a {1}|С {0} до {1}|从 {0} 到 {1}|Von {0} bis {1} Uhr|{0}부터 {1}까지
+jobClosed|Outside working hours|Fuera de horario|Сейчас нерабочее время|当前不在工作时段|Außerhalb der Arbeitszeit|근무 가능 시간 외
+jobRequirement|Requirement not met|No cumples los requisitos|Требования не выполнены|未满足条件|Voraussetzung nicht erfüllt|지원 조건 미충족
+jobChanged|The shift boundary passed. Refresh the offer to check availability.|Ha cambiado el horario. Actualiza la oferta para comprobar la disponibilidad.|Время сменилось. Обновите вакансию, чтобы проверить доступность.|已到时段交界。请刷新招聘启事，查看是否可接。|Die Schichtzeit hat sich geändert. Aktualisiere das Angebot, um die Verfügbarkeit zu prüfen.|근무 가능 시간대가 바뀌었습니다. 구인 광고를 새로 고쳐 지원 가능 여부를 확인하세요.
+refreshJob|Refresh offer|Actualizar oferta|Обновить вакансию|刷新招聘启事|Angebot aktualisieren|구인 광고 새로 고침
+positive|Plus {0}|Más {0}|Плюс {0}|加 {0}|Plus {0}|플러스 {0}
+unpacking|Putting food in the fridge|Guardando comida en la nevera|Продукты убирают в холодильник|正在把食物放入冰箱|Lebensmittel werden in den Kühlschrank gelegt|냉장고에 음식을 넣는 중
+noVisitor|No one is at the door.|No hay nadie en la puerta.|За дверью никого нет.|门外没有人。|Vor der Tür ist niemand.|문 앞에 아무도 없습니다.
+twoForOne|Two for the price of one|Dos por el precio de uno|Два по цене одного|买一送一|Zwei zum Preis von einem|하나 가격에 두 개
+discountOff|{0} percent off|{0} por ciento de descuento|Скидка {0} процентов|优惠百分之{0}|{0} Prozent Rabatt|{0}퍼센트 할인

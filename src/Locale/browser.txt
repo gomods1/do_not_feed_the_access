@@ -1,0 +1,38 @@
+noMatches|There is no entry to choose yet. Escape returns.|No hay ninguna entrada que elegir. Escape para volver.|Пока нечего выбирать. Нажмите Escape, чтобы вернуться.|暂无可选条目。按 Escape 返回。|Es gibt noch keinen Eintrag zur Auswahl. Mit Escape gehst du zurück.|아직 선택할 항목이 없습니다. Escape로 돌아갑니다.
+newQuery|New search|Nueva búsqueda|Новый поиск|新搜索|Neue Suche|새 검색
+query|Search terms, {0}|Términos de búsqueda, {0}|Условия поиска, {0}|搜索词，{0}|Suchbegriffe, {0}|검색어, {0}
+mailOpen|Reply requested|Respuesta pendiente|Требуется ответ|需要回复|Antwort erbeten|답장 요청
+mailReplied|Replied|Respondido|Ответ отправлен|已回复|Beantwortet|답장 보냄
+mailTime|Days left, {0}|Días restantes, {0}|Осталось дней, {0}|剩余天数，{0}|Verbleibende Tage, {0}|남은 일수, {0}
+webPage|Page contents|Contenido de la página|Содержимое страницы|页面内容|Seiteninhalt|페이지 내용
+webActions|Browser controls|Controles del navegador|Управление браузером|浏览器控件|Browsersteuerung|브라우저 조작
+site.Metayou|MeetaU profile|Perfil de MeetaU|Профиль MeetaU|MeetaU 个人资料|MeetaU-Profil|MeetaU 프로필
+site.Web|Website|Sitio web|Сайт|网站|Webseite|웹사이트
+site.Maps|Proowl Places map|Mapa de Proowl Places|Карта Proowl Places|Proowl Places 地图|Karte von Proowl Places|Proowl Places 지도
+site.Wiki|Clickopaedia|Clickopaedia|Энциклопедия Clickopaedia|Clickopaedia 百科|Clickopaedia-Lexikon|Clickopaedia 백과사전
+site.PhoneGuide|Phone book|Guía telefónica|Телефонный справочник|电话簿|Telefonbuch|전화번호부
+site.SearchResults|Results|Resultados|Результаты|搜索结果|Ergebnisse|검색 결과
+site.SearchScreen|Proowl search|Buscador Proowl|Поиск Proowl|Proowl 搜索|Proowl-Suche|Proowl 검색
+site.News|News article|Artículo de prensa|Новостная статья|新闻文章|Zeitungsartikel|뉴스 기사
+openNotes|Choose notebook terms|Elegir términos del cuaderno|Выбрать слова из блокнота|选择笔记本中的词条|Begriffe aus dem Notizblock wählen|노트에서 검색어 선택
+queryHint|Choose one or two terms from your notes.|Elige uno o dos términos de tus notas.|Выберите одно или два слова из записей.|从笔记中选择一到两个词条。|Wähle einen oder zwei Begriffe aus deinen Notizen.|노트에서 검색어를 한두 개 선택하세요.
+posts|Posts|Publicaciones|Публикации|帖子|Beiträge|게시물
+ad.search|A yellow owl with one eye larger than the other forms part of the Proowl logo. The white search box sits above a yellow button.|Un búho amarillo con un ojo más grande que el otro forma parte del logotipo de Proowl. La casilla blanca de búsqueda queda sobre un botón amarillo.|На логотипе Proowl жёлтая сова. Один глаз у неё больше другого. Под белым полем поиска жёлтая кнопка.|Proowl 标志里有一只黄猫头鹰，两只眼睛一大一小。白色搜索框下方是黄色按钮。|Zum Proowl-Logo gehört eine gelbe Eule mit unterschiedlich großen Augen. Unter dem weißen Suchfeld liegt eine gelbe Schaltfläche.|Proowl 로고에 한쪽 눈이 더 큰 노란 부엉이가 있습니다. 흰 검색창 아래에 노란 버튼이 있습니다.
+helpSite|Use the arrows for sections of the page. Enter reads a whole passage or collects a clue. Tab moves between groups. Return to your notebook to look up another term.|Recorre la página con las flechas. Intro lee el párrafo completo o anota una pista. Tabulador cambia de grupo. Vuelve al cuaderno para buscar otra palabra.|Стрелками переходите по разделам страницы. Enter читает отрывок целиком или записывает подсказку. Tab меняет группу. Вернитесь в блокнот, чтобы найти другое слово.|用方向键浏览页面各部分。按回车键朗读整段内容或收集线索。按 Tab 切换分组。要搜索其他词条，请返回笔记本。|Mit den Pfeilen wechselst du den Seitenabschnitt. Eingabe liest den ganzen Abschnitt vor oder sammelt einen Hinweis. Mit Tab wechselst du die Gruppe. Für einen anderen Suchbegriff gehst du zum Notizblock zurück.|방향키로 페이지의 각 부분을 이동합니다. Enter로 문단 전체를 읽거나 단서를 수집합니다. Tab으로 그룹을 바꿉니다. 다른 검색어를 찾으려면 노트로 돌아가세요.
+notices|Notifications|Avisos|Уведомления|通知|Benachrichtigungen|알림
+notifyMail|New email|Correo nuevo|Новое письмо|新邮件|Neue E-Mail|새 이메일
+notifyChat|Incoming chat|Chat entrante|Сообщение в чате|收到聊天消息|Eingehende Chatnachricht|새 채팅 메시지
+openNotice|Open|Abrir|Открыть|打开|Öffnen|열기
+hideNotice|Dismiss|Descartar|Скрыть|关闭通知|Ausblenden|알림 닫기
+aisles|Categories|Categorías|Категории|类别|Kategorien|분류
+products|Products|Productos|Товары|商品|Produkte|상품
+deliverTo|Delivery address|Dirección de entrega|Адрес доставки|送货地址|Lieferadresse|배송지
+outStock|Out of stock|Agotado|Нет в наличии|无货|Ausverkauft|품절
+lowStock|Low stock|Quedan pocas unidades|Заканчивается|库存不足|Geringer Bestand|재고 부족
+inStock|In stock|En stock|В наличии|有货|Auf Lager|재고 있음
+helpStore|Select a category, then an item to read its details. Choose a delivery address from your notes. Review the price and address before confirming the purchase.|Elige una categoría y luego un artículo para leer sus detalles. Elige la dirección de entrega en tus notas. Comprueba el precio y la dirección antes de confirmar la compra.|Выберите категорию, затем товар, чтобы узнать подробности. Выберите адрес доставки из записей. Проверьте цену и адрес перед подтверждением покупки.|先选类别，再选商品查看详情。从笔记中选择送货地址。确认购买前，请核对价格和地址。|Wähle erst eine Kategorie und dann einen Artikel, um die Details zu lesen. Wähle eine Lieferadresse aus deinen Notizen. Prüfe Preis und Adresse, bevor du den Kauf bestätigst.|분류를 고른 뒤 상품을 선택해 상세 정보를 읽습니다. 노트에서 배송지를 고르세요. 구매를 확정하기 전에 가격과 주소를 확인하세요.
+pin.MapaVia1|The red pin is on the last street at the edge of town. The fields separate it from the railway.|La chincheta roja marca la última calle del pueblo. Entre ella y la vía del tren hay campos.|Красная метка на последней улице на окраине города. Между ней и железной дорогой поля.|红色图钉位于城郊最外侧的街道上，与铁路之间隔着田野。|Die rote Nadel steckt an der letzten Straße am Stadtrand. Felder trennen sie von der Bahnlinie.|빨간 핀이 도시 외곽의 마지막 길에 꽂혀 있습니다. 핀과 철로 사이에 들판이 펼쳐져 있습니다.
+pin.MapaVia2|The red pin marks a grey block between a narrow green strip and the railway immediately to its right.|La chincheta roja señala una manzana gris entre una franja verde estrecha y la vía del tren justo a la derecha.|Красной меткой отмечен серый квартал. Слева узкая зелёная полоса, вплотную справа железная дорога.|红色图钉标出一块灰色街区，左边是狭长的绿地，右侧紧挨着铁路。|Die rote Nadel markiert einen grauen Häuserblock zwischen einem schmalen Grünstreifen und der Bahnlinie direkt rechts davon.|빨간 핀이 회색 구역을 가리킵니다. 왼쪽에는 좁은 녹지가, 바로 오른쪽에는 철로가 있습니다.
+pin.MapaVia3|The red pin sits where a street meets a brown patch on the western edge of the woods. The tracks lie farther right.|La chincheta roja marca el encuentro de una calle y una zona marrón al oeste del bosque. La vía del tren queda más a la derecha.|Красная метка там, где улица упирается в бурый участок на западной опушке леса. Правее идут рельсы.|红色图钉位于街道和树林西缘一块褐色地的交界处。铁轨在更靠右的位置。|Die rote Nadel steckt dort, wo eine Straße am westlichen Waldrand auf eine braune Fläche trifft. Weiter rechts liegen die Gleise.|빨간 핀이 숲 서쪽 가장자리의 갈색 땅과 길이 만나는 지점에 있습니다. 더 오른쪽에 철로가 보입니다.
+pin.Historia20 - Deer Esther - Proowl places - Mapa recortado pueblo 1|A red pin marks dark green land just to the right of a bend in the river.|Una chincheta roja marca una zona verde oscura justo a la derecha de un recodo del río.|Красная метка на тёмно-зелёном участке сразу справа от излучины реки.|红色图钉标出河湾右侧紧邻的一片深绿色土地。|Eine rote Nadel markiert eine dunkelgrüne Fläche gleich rechts einer Flussbiegung.|강이 굽는 지점 바로 오른쪽의 짙은 녹색 땅에 빨간 핀이 꽂혀 있습니다.
+queryPair|{0} and {1}|{0} y {1}|{0} и {1}|{0}和{1}|{0} und {1}|{0} 및 {1}

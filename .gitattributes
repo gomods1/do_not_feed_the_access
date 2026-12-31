@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.exe binary
+*.dll binary
+*.zip binary
+*.wav binary
+docs/*.txt -text
+docs/*.tsv -text
+*.patch text eol=lf

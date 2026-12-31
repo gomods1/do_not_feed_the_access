@@ -1,0 +1,91 @@
+# id | en | es | ru | ch | ge | ko
+startup|Do Not Feed the Access loaded. F1 for help.|Do Not Feed the Access cargado. F1 para la ayuda.|Do Not Feed the Access загружен. Справка по F1.|Do Not Feed the Access 已加载。按 F1 查看帮助。|Do Not Feed the Access geladen. F1 öffnet die Hilfe.|Do Not Feed the Access를 불러왔습니다. F1을 누르면 도움말이 열립니다.
+intro|Alawar Premium, Fictiorama Studios and Badland Publishing. Escape skips the logos.|Alawar Premium, Fictiorama Studios y Badland Publishing. Escape salta los logotipos.|Alawar Premium, Fictiorama Studios и Badland Publishing. Нажмите Escape, чтобы пропустить заставки.|Alawar Premium、Fictiorama Studios 和 Badland Publishing。按 Escape 跳过片头。|Alawar Premium, Fictiorama Studios und Badland Publishing. Escape überspringt die Logos.|Alawar Premium, Fictiorama Studios, Badland Publishing. Escape로 로고를 건너뜁니다.
+title|Do Not Feed the Monkeys. Main menu|Do Not Feed the Monkeys. Menú principal|Do Not Feed the Monkeys. Главное меню|Do Not Feed the Monkeys。主菜单|Do Not Feed the Monkeys. Hauptmenü|Do Not Feed the Monkeys. 메인 메뉴
+ad.title|A test pattern flickers on a monitor. A monkey with a third eye stares out from a triangle. Blue arrows link handwritten choices in a spiral notebook.|Parpadea una carta de ajuste en el monitor. Un mono con un tercer ojo mira desde un triángulo. En un cuaderno de espiral, unas flechas azules unen las opciones escritas a mano.|На мониторе мерцает испытательная таблица. Из треугольника глядит обезьяна с третьим глазом. В блокноте на спирали синие стрелки соединяют написанные от руки пункты меню.|显示器上的测试图在闪烁。三角形里，一只长着第三只眼的猴子朝外看。螺旋笔记本上，蓝色箭头连着手写的菜单选项。|Auf einem Monitor flimmert ein Testbild. Aus einem Dreieck starrt ein Affe mit einem dritten Auge. In einem Spiralblock verbinden blaue Pfeile die handgeschriebenen Menüpunkte.|모니터에서 시험 화면이 깜박입니다. 삼각형 속에서 눈이 세 개인 원숭이가 빤히 쳐다봅니다. 스프링 노트에는 손으로 쓴 메뉴 항목들이 파란 화살표로 이어져 있습니다.
+pause|Pause menu|Menú de pausa|Меню паузы|暂停菜单|Pausenmenü|일시 정지 메뉴
+game|Game|Partida|Игра|游戏|Spiel|게임
+other|More options|Más opciones|Другие параметры|更多选项|Weitere Optionen|기타 옵션
+options|Settings|Ajustes|Настройки|设置|Einstellungen|설정
+continue|Continue|Continuar|Продолжить|继续|Fortsetzen|계속하기
+load|Load game|Cargar partida|Загрузить игру|加载游戏|Spiel laden|게임 불러오기
+new|New game|Nueva partida|Новая игра|新游戏|Neues Spiel|새 게임
+exit|Exit|Salir|Выйти|退出|Beenden|종료
+credits|Credits|Créditos|Титры|制作人员|Mitwirkende|제작진
+creditsPage|{0}, page {1} of {2}|{0}, página {1} de {2}|{0}, страница {1} из {2}|{0}，第 {1} 页，共 {2} 页|{0}, Seite {1} von {2}|{0}, 총 {2}페이지 중 {1}페이지
+shortcuts|Shortcuts|Atajos|Горячие клавиши|快捷键|Tastenkürzel|단축키
+loading|Loading|Cargando|Загрузка|正在加载|Wird geladen|불러오는 중
+back|Back|Volver|Назад|返回|Zurück|뒤로
+flower|Red flower with a gold centre|Flor roja con el centro dorado|Красный цветок с золотистой серединкой|金色花心的红花|Rote Blume mit goldener Mitte|꽃술이 금빛인 빨간 꽃
+duck|Yellow rubber duck in sunglasses|Patito de goma amarillo con gafas de sol|Жёлтая резиновая утка в солнечных очках|戴着墨镜的黄色橡皮鸭|Gelbe Gummiente mit Sonnenbrille|선글라스를 쓴 노란 고무 오리
+ginger|Smiling gingerbread figure with red buttons|Muñeco sonriente de jengibre con botones rojos|Улыбающийся пряничный человечек с красными пуговицами|微笑的姜饼人，身上有红纽扣|Lächelndes Lebkuchenmännchen mit roten Knöpfen|빨간 단추를 단 채 웃는 진저브레드맨
+robot|Silver robot with round yellow eyes|Robot plateado de ojos amarillos redondos|Серебристый робот с круглыми жёлтыми глазами|长着黄色圆眼睛的银色机器人|Silberner Roboter mit runden gelben Augen|둥글고 노란 눈을 가진 은색 로봇
+profile|Avatar {0}. {1}|Avatar {0}. {1}|Аватар {0}. {1}|头像 {0}。{1}|Avatar {0}. {1}|아바타 {0}. {1}
+easy|Peeper mode|Modo mirón|Режим наблюдателя|偷窥模式|Spannermodus|엿보기 모드
+easyInfo|Easy mode disables Steam achievements.|El modo fácil desactiva los logros de Steam.|В лёгком режиме достижения Steam отключены.|简单模式下无法获得 Steam 成就。|Im einfachen Modus sind Steam-Errungenschaften deaktiviert.|쉬움 모드에서는 Steam 도전 과제를 달성할 수 없습니다.
+edge|No more choices|No hay más opciones|Других вариантов нет|没有其他选项|Keine weiteren Optionen|다른 선택지가 없습니다
+display|Display|Pantalla|Экран|显示|Anzeige|화면
+sound|Sound|Sonido|Звук|声音|Ton|소리
+settings|Do Not Feed the Access settings|Ajustes de Do Not Feed the Access|Настройки Do Not Feed the Access|Do Not Feed the Access 设置|Einstellungen für Do Not Feed the Access|Do Not Feed the Access 설정
+choice|{0}, {1}|{0}, {1}|{0}, {1}|{0}，{1}|{0}, {1}|{0}, {1}
+checkbox|{0}, checkbox, {1}|{0}, casilla, {1}|{0}, флажок, {1}|{0}，复选框，{1}|{0}, Kontrollkästchen, {1}|{0}, 체크 상자, {1}
+on|checked|marcada|установлен|已选中|aktiviert|선택됨
+off|unchecked|desmarcada|снят|未选中|nicht aktiviert|선택 안 됨
+accept|Confirm|Confirmar|Подтвердить|确认|Bestätigen|확인
+cancel|Cancel|Cancelar|Отмена|取消|Abbrechen|취소
+confirm|Are you sure?|¿Seguro?|Вы уверены?|确定吗？|Bist du sicher?|정말 진행할까요?
+saveFailed|Could not save your settings|No se han podido guardar los ajustes|Не удалось сохранить настройки|无法保存设置|Einstellungen konnten nicht gespeichert werden|설정을 저장하지 못했습니다
+speech|Speech|Voz|Речь|语音|Sprachausgabe|음성
+pictures|Scene descriptions|Audiodescripción|Описание сцен|场景描述|Szenenbeschreibungen|장면 설명
+pictures0|Off|Desactivada|Выключено|关闭|Aus|끔
+pictures1|First visit|Primera visita|При первом посещении|首次进入时|Beim ersten Besuch|처음 방문할 때
+pictures2|On|Activada|Включено|开启|Ein|켬
+picturesInfo|Left or right changes how often scenes are described. Control R repeats the current description. First visit describes each place once. Movements are announced whenever they happen again.|Izquierda o derecha cambia la frecuencia de las descripciones. Control R repite la descripción actual. Con la primera visita, cada lugar se describe una sola vez. Los movimientos se anuncian cada vez que se repiten.|Стрелками влево и вправо выберите, как часто описывать сцены. Control R повторяет текущее описание. В режиме первого посещения каждое место описывается один раз. О движениях сообщается каждый раз, когда они повторяются.|用左右方向键调整场景描述的频率。按 Control R 重听当前描述。选择首次查看时，每个地点只描述一次。动作每次再出现时都会播报。|Mit Pfeil links und rechts änderst du, wie oft Szenen beschrieben werden. Strg R wiederholt die aktuelle Beschreibung. Beim ersten Besuch wird jeder Ort nur einmal beschrieben. Bewegungen werden jedes Mal angesagt, wenn sie sich wiederholen.|왼쪽과 오른쪽 화살표로 장면 설명 빈도를 바꿉니다. Control R로 현재 설명을 다시 듣습니다. 첫 방문으로 설정하면 장소는 한 번만 설명합니다. 움직임은 다시 일어날 때마다 알려 줍니다.
+hints|Help hints|Avisos de ayuda|Подсказки|帮助提示|Hilfetipps|도움말 안내
+hintsInfo|Mention F1 on first entering each type of screen, and add the keys when the game explains something with the mouse.|Recuerda la tecla F1 al entrar por primera vez en cada tipo de pantalla y añade las teclas cuando el juego explica algo con el ratón.|Напоминать о клавише F1 при первом открытии экрана каждого типа и добавлять клавиши, когда игра объясняет действия мышью.|首次进入每种界面时提示按 F1 查看帮助，并在游戏讲解鼠标操作时补充对应按键。|Beim ersten Öffnen jeder Bildschirmart auf F1 hinweisen und die Tasten ergänzen, wenn das Spiel etwas mit der Maus erklärt.|각 화면을 처음 열 때 F1 도움말을 안내하고, 게임이 마우스 조작을 설명할 때 해당 키를 덧붙입니다.
+braille|Braille|Braille|Брайль|盲文|Braille|점자
+brailleInfo|Send the same text to a braille display when supported.|Envía el texto a la línea braille si está disponible.|Если дисплей Брайля поддерживается, отправлять на него тот же текст.|如果支持盲文点显器，将相同的文本发送到点显器。|Denselben Text an die Braillezeile senden, wenn sie unterstützt wird.|점자 디스플레이가 지원되면 같은 내용을 점자로도 보냅니다.
+wholeText|Do not split text|No dividir el texto|Не разбивать текст|不拆分文本|Text nicht aufteilen|텍스트 나누지 않기
+wholeTextInfo|Read each page of a letter, article or newspaper story in one piece. When off, it is read in short parts.|Lee de una vez cada página de una carta, un artículo o una noticia del periódico. Si está desactivado, lee por partes cortas.|Читать каждую страницу письма, статьи или газетной заметки целиком. Если выключено, текст читается короткими частями.|将信件、文章或报纸报道的每一页一次读完。关闭后会分成短句朗读。|Jede Seite eines Briefs, Artikels oder Zeitungsberichts am Stück lesen. Wenn ausgeschaltet, wird in kurzen Teilen gelesen.|편지, 글, 신문 기사의 각 페이지를 한 번에 읽습니다. 끄면 짧게 나누어 읽습니다.
+rate|Speech pacing, {0} characters per second|Ritmo de avisos, {0} caracteres por segundo|Темп чтения, знаков в секунду {0}|朗读节奏，每秒 {0} 个字符|Lesetempo, {0} Zeichen pro Sekunde|읽기 속도, 초당 {0}자
+rateInfo|Left or right adjusts the estimated reading speed used to space automatic messages.|Izquierda o derecha ajusta la velocidad de lectura estimada para espaciar los avisos automáticos.|Стрелками влево и вправо задайте примерную скорость чтения. От неё зависят интервалы между автоматическими сообщениями.|用左右方向键设定估计的朗读速度，以调整自动播报的间隔。|Mit Pfeil links und rechts stellst du das geschätzte Lesetempo ein. Es bestimmt die Pausen zwischen automatischen Ansagen.|왼쪽과 오른쪽 화살표로 예상 읽기 속도를 조절합니다. 이 속도에 따라 자동 안내 간격이 달라집니다.
+alerts|Status changes|Cambios de estado|Изменения состояния|状态变化|Statusänderungen|상태 변화
+alertsInfo|Announce new alerts, flashing cameras, clues that appear on camera and changes to your needs.|Anuncia avisos, cámaras con el piloto parpadeando, pistas que aparecen en cámara y cambios en tus necesidades.|Сообщать о новых оповещениях, мигающих камерах, подсказках в кадре и изменениях потребностей.|播报新提醒、闪灯的摄像头、画面中出现的线索和需求变化。|Neue Meldungen, blinkende Kameras, Hinweise im Kamerabild und Änderungen deiner Bedürfnisse ansagen.|새 알림, 깜박이는 카메라, 화면에 나타난 단서와 건강, 포만감, 휴식 상태의 변화를 알려 줍니다.
+conversation|Automatic dialogue|Diálogos automáticos|Автоматическое чтение диалогов|自动朗读对话|Dialoge automatisch lesen|대화 자동 읽기
+conversationInfo|Read new speech bubbles as they appear.|Lee los bocadillos nuevos al aparecer.|Читать реплики при появлении речевых пузырей.|出现新的对话气泡时自动朗读。|Neue Sprechblasen beim Erscheinen vorlesen.|새 말풍선이 나타나면 읽어 줍니다.
+showFocus|Show focus on screen|Mostrar foco en pantalla|Показывать фокус на экране|在屏幕上显示焦点|Fokus auf dem Bildschirm anzeigen|화면에 초점 표시
+showFocusInfo|Show the keyboard selection at the top of the game window.|Muestra la selección del teclado en la parte superior de la ventana.|Показывать выбранный с клавиатуры пункт вверху игрового окна.|在游戏窗口顶部显示键盘选中的项目。|Die Tastaturauswahl oben im Spielfenster anzeigen.|게임 창 위쪽에 키보드로 선택한 항목을 표시합니다.
+hint|F1 for help|Ayuda con F1|Справка по F1|按 F1 查看帮助|F1 öffnet die Hilfe|F1로 도움말 열기
+help|Help. {0}|Ayuda. {0}|Справка. {0}|帮助。{0}|Hilfe. {0}|도움말. {0}
+helpMenu|Use Up and Down to choose an option. Enter activates it.|Elige con arriba y abajo. Pulsa Intro para activar.|Выберите пункт стрелками вверх и вниз. Чтобы открыть его, нажмите Enter.|用上下方向键选择选项。按回车键执行。|Wähle mit Pfeil auf und ab einen Eintrag. Mit Eingabe aktivierst du ihn.|위아래 화살표로 항목을 고르세요. Enter로 실행합니다.
+helpNew|Set the difficulty before selecting your portrait. Enter on a portrait starts the game.|Elige la dificultad antes que el retrato. Intro sobre un retrato empieza la partida.|Перед выбором аватара задайте сложность. Нажмите Enter на аватаре, чтобы начать игру.|先设置难度，再选择头像。选中头像后按回车键开始游戏。|Stelle vor der Wahl deines Avatars den Schwierigkeitsgrad ein. Mit Eingabe auf einem Avatar startest du das Spiel.|아바타를 고르기 전에 난이도를 설정하세요. 아바타에서 Enter를 누르면 게임이 시작됩니다.
+helpOptions|Use Left and Right for values. Enter toggles checkboxes. Apply confirms display changes.|Usa izquierda y derecha para cambiar valores. Intro marca casillas. Aplicar confirma los cambios de pantalla.|Стрелки влево и вправо меняют значения. Enter устанавливает и снимает флажки. Чтобы подтвердить настройки экрана, выберите «Применить».|用左右方向键调整数值。按回车键切换复选框。选择应用以确认显示设置。|Pfeil links und rechts ändern Werte. Eingabe schaltet Kontrollkästchen um. Übernehmen bestätigt die Anzeigeeinstellungen.|왼쪽과 오른쪽 화살표로 값을 바꿉니다. Enter로 체크 상자를 전환합니다. 화면 설정을 확정하려면 적용을 선택하세요.
+helpSettings|Enter toggles a setting. Left and Right change a value. Changes are saved immediately.|Intro cambia el estado de una casilla. Izquierda y derecha cambian valores. Los cambios se guardan al instante.|Enter включает и выключает параметр. Стрелки влево и вправо меняют значение. Изменения сохраняются сразу.|按回车键开关设置。用左右方向键更改数值。更改会立即保存。|Mit Eingabe schaltest du eine Option ein oder aus. Pfeil links und rechts ändern den Wert. Änderungen werden sofort gespeichert.|Enter로 설정을 켜거나 끕니다. 왼쪽과 오른쪽 화살표로 값을 바꿉니다. 변경 사항은 즉시 저장됩니다.
+helpLoad|Select the day with Left and Right. Review its details with Control Up and choose Load.|Elige el día con izquierda y derecha. Consulta sus datos con Control arriba y selecciona Cargar.|Выберите день стрелками влево и вправо. Нажмите Control и стрелку вверх для подробностей, затем выберите загрузку.|用左右方向键选择日期。按 Control 加上方向键查看详情，再选择加载。|Wähle mit Pfeil links und rechts einen Tag. Lies mit Strg und Pfeil auf die Einzelheiten und wähle Laden.|왼쪽과 오른쪽 화살표로 날짜를 고르세요. Control과 위쪽 화살표로 세부 정보를 확인한 뒤 불러오기를 선택하세요.
+helpCredits|Use Left or Right to turn pages and Control Up for names.|Izquierda o derecha cambia de página. Control arriba lee los nombres.|Стрелки влево и вправо листают страницы. Control и стрелка вверх читают имена.|用左右方向键翻页。按 Control 加上方向键朗读姓名。|Mit Pfeil links und rechts blätterst du um. Strg und Pfeil auf liest die Namen vor.|왼쪽과 오른쪽 화살표로 페이지를 넘기고 Control과 위쪽 화살표로 이름을 듣습니다.
+helpMove|Up and Down move through items. Home and End go to the ends. Enter chooses. Backspace or Escape goes back.|Arriba y abajo recorren los elementos. Inicio y Fin van a los extremos. Intro elige. Retroceso o Escape vuelve atrás.|Стрелки вверх и вниз перемещают по списку. Home и End переходят к началу и концу. Enter выбирает пункт. Backspace или Escape возвращает назад.|用上下方向键移动。按 Home 或 End 跳到开头或末尾。按回车键选择，按退格键或 Escape 返回。|Pfeil auf und ab wechseln den Eintrag. Pos1 und Ende springen zum Anfang und Ende. Eingabe wählt aus. Rücktaste oder Escape geht zurück.|위아래 화살표로 항목을 이동합니다. Home과 End로 처음과 끝으로 갑니다. Enter로 선택하고 Backspace나 Escape로 돌아갑니다.
+helpTab|Tab or Page Down goes to the next section. Shift Tab or Page Up goes to the previous section.|Tabulador o Avance de página va a la sección siguiente. Mayúsculas Tabulador o Retroceso de página vuelve a la anterior.|Tab или Page Down переводит в следующий раздел. Shift и Tab или Page Up возвращает в предыдущий.|按 Tab 或 Page Down 前往下一分区。按 Shift 加 Tab 或 Page Up 返回上一分区。|Tab oder Bild ab springt zum nächsten Abschnitt. Umschalt und Tab oder Bild auf springt zum vorherigen.|Tab 또는 Page Down으로 다음 구역에 갑니다. Shift와 Tab을 함께 누르거나 Page Up으로 이전 구역에 갑니다.
+helpDetails|Control Up reads the next detail. Control Down goes back to the name.|Control arriba lee el siguiente detalle. Control abajo vuelve al nombre.|Control и стрелка вверх читают следующую подробность. Control и стрелка вниз возвращают к названию.|按 Control 加上方向键朗读下一条详情。按 Control 加下方向键回到名称。|Strg und Pfeil auf liest das nächste Detail. Strg und Pfeil ab führt zurück zum Namen.|Control과 위쪽 화살표로 다음 세부 정보를 읽습니다. Control과 아래쪽 화살표로 이름으로 돌아갑니다.
+helpReview|Control Left and Right switch between focus, page, events, story and status. Control Up starts reading.|Control izquierda y derecha cambia entre foco, página, sucesos, historia y estado. Control arriba empieza a leer.|Control со стрелками влево и вправо переключает выбор, страницу, события, сюжет и состояние. Для чтения нажмите Control и стрелку вверх.|按住 Control，配合左右方向键在当前选择、页面、事件、剧情和状态之间切换。按 Control 加上方向键开始朗读。|Mit Strg und Pfeil links oder rechts wechselst du zwischen Auswahl, Seite, Ereignissen, Handlung und Status. Strg und Pfeil auf startet das Lesen.|Control과 왼쪽 또는 오른쪽 화살표로 선택 항목, 페이지, 이벤트, 이야기, 상태를 전환합니다. Control과 위쪽 화살표로 읽기를 시작합니다.
+helpRepeat|R repeats the current selection. Control R repeats the current scene description.|R repite la selección. Control R repite la descripción actual.|R повторяет выбранный пункт. Control R повторяет описание текущей сцены.|按 R 重听当前选项。按 Control R 重听当前场景描述。|R wiederholt die Auswahl. Strg R wiederholt die aktuelle Szenenbeschreibung.|R로 선택한 항목을 다시 듣습니다. Control R로 현재 장면 설명을 다시 듣습니다.
+helpHud|During play use Control T for time, Control H for needs and Control M for money.|Durante la partida, Control T dice la hora, Control H las necesidades y Control M el dinero.|В игре Control T сообщает время, Control H читает потребности, а Control M называет сумму денег.|游戏中按 Control T 查询时间，Control H 查询需求，Control M 查询余额。|Im Spiel nennt Strg T die Uhrzeit, Strg H deine Bedürfnisse und Strg M deinen Kontostand.|게임 중 Control T로 시간, Control H로 건강과 필요 상태, Control M으로 소지금을 확인합니다.
+helpExit|F1, Enter or Escape closes help.|F1, Intro o Escape cierra la ayuda.|Нажмите F1, Enter или Escape, чтобы закрыть справку.|按 F1、回车键或 Escape 关闭帮助。|F1, Eingabe oder Escape schließt die Hilfe.|F1, Enter 또는 Escape로 도움말을 닫습니다.
+adjust|Left or right to change|Izquierda o derecha para cambiar|Измените стрелкой влево или вправо|按左右方向键更改|Mit Pfeil links oder rechts ändern|왼쪽 또는 오른쪽 화살표로 변경
+detailsHint|Control Up for details|Control arriba para más detalles|Для подробностей нажмите Control и стрелку вверх|按 Control 加上方向键查看详情|Details mit Strg und Pfeil auf|Control과 위쪽 화살표로 세부 정보 확인
+details|Selection|Selección|Выбранный пункт|当前选择|Auswahl|선택 항목
+page|Page|Página|Страница|页面|Seite|페이지
+story|Story|Historia|Сюжет|剧情|Handlung|이야기
+events|Events|Sucesos|События|事件|Ereignisse|이벤트
+status|Status|Estado|Состояние|状态|Status|상태
+buffer|{0}, {1} entries|{0}, {1} entradas|{0}, записей {1}|{0}，共 {1} 条|{0}, {1} Einträge|{0}, {1}개 항목
+locked|{0}, unavailable|{0}, no disponible|{0}, недоступно|{0}，不可用|{0}, nicht verfügbar|{0}, 사용 불가
+unavailable|Unavailable|No disponible|Недоступно|不可用|Nicht verfügbar|사용 불가
+oneSection|One section. Use Up or Down.|Una sección. Usa arriba o abajo.|Один раздел. Используйте стрелки вверх и вниз.|只有一个分区。请用上下方向键。|Nur ein Abschnitt. Nutze Pfeil auf oder ab.|구역이 하나입니다. 위아래 화살표를 사용하세요.
+empty|Empty|Vacío|Пусто|空|Leer|비어 있음
+top|Start. {0}|Principio. {0}|Начало. {0}|开头。{0}|Anfang. {0}|처음. {0}
+bottom|End. {0}|Final. {0}|Конец. {0}|末尾。{0}|Ende. {0}|끝. {0}
+money|{0} dollars|{0} dólares|Долларов {0}|{0} 美元|{0} Dollar|{0}달러
+time|Day {0}, {1:00}:{2:00}|Día {0}, {1:00}:{2:00}|День {0}, {1:00}:{2:00}|第 {0} 天，{1:00}:{2:00}|Tag {0}, {1:00}:{2:00}|{0}일 차, {1:00}시 {2:00}분
+languageName|English|Castellano|Русский|中文|Deutsch|한국어
+oneDollar|1 dollar|1 dólar|1 доллар|1 美元|1 Dollar|1달러
+negative|Minus {0}|Menos {0}|Минус {0}|负 {0}|Minus {0}|마이너스 {0}

@@ -1,0 +1,4 @@
+# family	file	gain	pitch multiplier	low pass Hz	cooldown seconds
+relay	relay.wav	0.32	1.00	5200	0.14
+paper	paper.wav	0.25	0.96	4500	0.35
+pulse	pulse.wav	0.40	1.00	3400	0.65
